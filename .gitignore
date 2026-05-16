@@ -1,0 +1,27 @@
+# Build artifacts
+bin/test
+bin/test_client
+*.o
+
+# Runtime data
+queue/*
+delivered/*
+spam/*
+!queue/.gitkeep
+!delivered/.gitkeep
+!spam/.gitkeep
+
+# Logs
+log/*
+!log/.gitkeep
+
+# Editor
+*.swp
+*.swo
+*~
+.*.swp
+.*.swo
+
+# OS
+.DS_Store
+Thumbs.db
